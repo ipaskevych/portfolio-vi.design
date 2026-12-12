@@ -5,10 +5,23 @@
     "description": "Social-Media-Designerin, Content-Managerin, Reels-Produktion"
   },
   "Header": {
+    "about": "Über mich",
     "cases": "Projekte",
     "services": "Leistungen",
     "contact": "Kontakt"
   },
+"About": {
+  "title": "Über mich",
+  "close": "Schließen",
+  "lead": "Hallo! Ich bin Vita, Social-Media-Designerin und Videoeditorin.",
+  "paragraphs": [
+    "Ich helfe Unternehmen, visuell ansprechende und durchdachte Instagram-Profile aufzubauen, in denen Ästhetik und Marketing zusammenwirken. Mir geht es nicht nur darum, ein schönes Bild zu gestalten, sondern ein Erscheinungsbild zu schaffen, das die Persönlichkeit der Marke widerspiegelt, die Aufmerksamkeit der Zielgruppe weckt und hilft, aus Followern Kunden zu machen.",
+    "Außerdem schneide ich Videos und Reels und achte dabei auf Dynamik, Details und darauf, die Aufmerksamkeit der Zuschauer zu halten. Mein Ziel ist es, Inhalte zu schaffen, die man nicht nur gern anschaut, sondern nach denen man mehr über die Marke erfahren und vor allem ihre Leistungen in Anspruch nehmen möchte.",
+    "Mein Interesse an diesem Bereich entstand schon in der Kindheit. Ich habe selbstständig Social-Media-Profile geführt, Videos zu meinen Lieblingsspielen geschnitten, mit Designs experimentiert und mich im Verkauf versucht: Ich habe eigene Produkte entwickelt und Waren weiterverkauft.",
+    "Damals war es nur ein Hobby, doch mit der Zeit wurde daraus ein bewusstes berufliches Interesse. Heute entwickle ich mich in diesem Bereich weiter und verbinde Kreativität, visuelles Denken und das Verständnis dafür, wie Content funktioniert."
+  ]
+},
+
   "Hero": {
     "title": "VI.DESIGN — Reels-Portfolio: Social-Media-Designerin, Content-Managerin, Reels-Produktion",
     "alt": "VI.DESIGN Portfolio-Banner"
@@ -20,6 +33,9 @@
     "photo": "Foto",
     "videoLabel": "VIDEO",
     "photoLabel": "FOTO",
+    "before": "Vorher",
+    "after": "Nachher",
+    "compare": "Vorher-Nachher-Vergleich",
     "items": {
       "botox": {
         "title": "Botox 360: Das bringt die Behandlung",

@@ -2,6 +2,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import LanguageSwitcher from "../LanguageSwitcher/LanguageSwitcher";
 import styles from "./Header.module.css";
+import AboutModal from "../AboutModal/AboutModal";
 
 export default function Header() {
   const t = useTranslations("Header");
@@ -14,6 +15,7 @@ export default function Header() {
         </Link>
 
         <nav className={styles.nav}>
+          <AboutModal />
           <a href="#cases">{t("cases")}</a>
           <a href="#services">{t("services")}</a>
           <a href="#contact">{t("contact")}</a>

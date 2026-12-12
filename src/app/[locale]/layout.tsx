@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Oswald, Montserrat, Marck_Script } from "next/font/google";
+import {Oswald,Montserrat,Marck_Script,Cormorant_Garamond,} from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -19,6 +19,12 @@ const marck = Marck_Script({
   subsets: ["latin", "cyrillic"],
   weight: "400",
   variable: "--font-marck",
+});
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin", "cyrillic"],
+  weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
+  variable: "--font-cormorant",
 });
 
 export function generateStaticParams() {
@@ -49,7 +55,7 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale}
-      className={`${oswald.variable} ${montserrat.variable} ${marck.variable}`}
+      className={`${oswald.variable} ${montserrat.variable} ${marck.variable} ${cormorant.variable}`}
     >
       <body>
         <NextIntlClientProvider>

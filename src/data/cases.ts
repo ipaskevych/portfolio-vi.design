@@ -3,7 +3,8 @@ export type CaseType = "video" | "photo";
 export interface CaseItem {
   id: string;
   type: CaseType;
-  // позже добавим: publicId из Cloudinary
+  before?: string; // позже: public_id из Cloudinary
+  after?: string;
 }
 
 export const cases: CaseItem[] = [
@@ -11,8 +12,18 @@ export const cases: CaseItem[] = [
   { id: "radiesse", type: "video" },
   { id: "hands", type: "video" },
   { id: "later", type: "video" },
-  { id: "salon", type: "photo" },
-  { id: "products", type: "photo" },
-  { id: "portrait", type: "photo" },
+  {
+    id: "salon",
+    type: "photo",
+    before: "/cases/photo-1-before.webp",
+    after: "/cases/photo-1-after.webp",
+  },
+  {
+    id: "products",
+    type: "photo",
+    before: "/cases/photo-2-before.webp",
+    after: "/cases/photo-2-after.webp",
+  },
+  
   { id: "stories", type: "photo" },
 ];

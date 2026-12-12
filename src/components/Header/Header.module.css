@@ -42,6 +42,21 @@
     color: var(--green);
 }
 
+.nav button {
+    padding: 0;
+    border: none;
+    background: none;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    text-transform: inherit;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.nav button:hover {
+    color: var(--green);
+}
 @media (max-width: 640px) {
     .nav {
         display: none;

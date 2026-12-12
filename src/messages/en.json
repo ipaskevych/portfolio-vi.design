@@ -5,10 +5,23 @@
     "description": "Social media designer, content manager, Reels production"
   },
   "Header": {
+    "about": "About me",
     "cases": "Cases",
     "services": "Services",
     "contact": "Contact"
   },
+"About": {
+  "title": "About me",
+  "close": "Close",
+  "lead": "Hi! I'm Vita, an SMM designer and video editor.",
+  "paragraphs": [
+    "I help businesses build visually appealing, well-thought-out Instagram profiles where aesthetics and marketing work hand in hand. For me, it's not just about making a pretty picture, but about creating visuals that reflect the brand's personality, catch the audience's attention and help turn followers into customers.",
+    "I also edit videos and Reels, paying close attention to dynamics, details and viewer retention. My goal is to create content that people don't just want to watch, but that makes them want to learn more about the brand and, above all, use its services.",
+    "My interest in this field began in childhood. I ran social media profiles on my own, edited videos about my favorite games, experimented with design and tried my hand at sales: I created my own products and did resale.",
+    "Back then it was just a hobby, but over time it grew into a conscious professional interest. Today I keep growing in this field, combining creativity, visual thinking and an understanding of how content works."
+  ]
+},
+
   "Hero": {
     "title": "VI.DESIGN — Reels Portfolio: social media designer, content manager, Reels production",
     "alt": "VI.DESIGN portfolio banner"
@@ -20,6 +33,9 @@
     "photo": "Photo",
     "videoLabel": "VIDEO",
     "photoLabel": "PHOTO",
+    "before": "Before",
+    "after": "After",
+    "compare": "Before and after comparison",
     "items": {
       "botox": {
         "title": "Botox 360: what to expect from the procedure",

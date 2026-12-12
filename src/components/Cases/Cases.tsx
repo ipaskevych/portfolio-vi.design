@@ -41,7 +41,13 @@ export default function Cases() {
             return item.type === "video" ? (
               <VideoCard key={item.id} id={item.id} number={index + 1} />
             ) : (
-              <PhotoCard key={item.id} id={item.id} number={index + 1} />
+              <PhotoCard
+                key={item.id}
+                id={item.id}
+                number={index + 1}
+                before={item.before}
+                after={item.after}
+              />
             );
           })}
         </div>
