@@ -12,5 +12,38 @@
   "Hero": {
     "title": "VI.DESIGN — Reels Portfolio: social media designer, content manager, Reels production",
     "alt": "VI.DESIGN portfolio banner"
+  },
+  "Cases": {
+    "title": "Cases",
+    "all": "All",
+    "video": "Video",
+    "photo": "Photo",
+    "videoLabel": "VIDEO",
+    "photoLabel": "PHOTO",
+    "items": {
+      "botox": {
+        "title": "Botox 360: what to expect from the procedure",
+        "tag": "Botox 360"
+      },
+      "radiesse": {
+        "title": "Radiesse: getting to know the treatment",
+        "tag": "Radiesse treatment"
+      },
+      "hands": {
+        "title": "Hands reveal your age: how biorevitalization works",
+        "tag": "Hand biorevitalization"
+      },
+      "later": {
+        "title": "“Later” is never the right time for self-care",
+        "tag": "First signs of aging"
+      },
+      "salon": { "title": "Salon interior shoot", "tag": "Photography" },
+      "products": {
+        "title": "Cosmetics product shoot",
+        "tag": "Product shoot"
+      },
+      "portrait": { "title": "Specialist portraits", "tag": "Portrait" },
+      "stories": { "title": "Stories design", "tag": "Design" }
+    }
   }
 }

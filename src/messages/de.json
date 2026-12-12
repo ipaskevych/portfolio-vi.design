@@ -12,5 +12,38 @@
   "Hero": {
     "title": "VI.DESIGN — Reels-Portfolio: Social-Media-Designerin, Content-Managerin, Reels-Produktion",
     "alt": "VI.DESIGN Portfolio-Banner"
+  },
+  "Cases": {
+    "title": "Projekte",
+    "all": "Alle",
+    "video": "Video",
+    "photo": "Foto",
+    "videoLabel": "VIDEO",
+    "photoLabel": "FOTO",
+    "items": {
+      "botox": {
+        "title": "Botox 360: Das bringt die Behandlung",
+        "tag": "Botox 360"
+      },
+      "radiesse": {
+        "title": "Radiesse: Die Behandlung im Überblick",
+        "tag": "Radiesse-Behandlung"
+      },
+      "hands": {
+        "title": "Hände verraten das Alter: So wirkt Biorevitalisierung",
+        "tag": "Handbiorevitalisierung"
+      },
+      "later": {
+        "title": "„Später“ ist nie der richtige Moment für Selbstfürsorge",
+        "tag": "Erste Anzeichen der Hautalterung"
+      },
+      "salon": { "title": "Fotoshooting im Salon", "tag": "Fotografie" },
+      "products": {
+        "title": "Produktfotos Kosmetik",
+        "tag": "Produktfotografie"
+      },
+      "portrait": { "title": "Porträts der Fachkräfte", "tag": "Porträt" },
+      "stories": { "title": "Stories-Design", "tag": "Design" }
+    }
   }
 }

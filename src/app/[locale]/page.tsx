@@ -1,5 +1,6 @@
 import { setRequestLocale } from "next-intl/server";
 import Hero from "@/components/Hero/Hero";
+import Cases from "@/components/Cases/Cases";
 
 export default async function Home({
   params,
@@ -12,6 +13,7 @@ export default async function Home({
   return (
     <main>
       <Hero />
+      <Cases />
     </main>
   );
 }
