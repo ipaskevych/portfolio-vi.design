@@ -1,0 +1,72 @@
+.wrapper {
+    position: relative;
+}
+
+.button,
+.option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--brown);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.button {
+    padding: 8px 14px;
+    border: 1px solid rgba(73, 51, 32, 0.25);
+    border-radius: 999px;
+    transition: background 0.2s;
+}
+
+.button:hover {
+    background: rgba(73, 51, 32, 0.06);
+}
+
+.flag {
+    width: 22px;
+    height: auto;
+    border-radius: 3px;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+
+.chevron {
+    transition: transform 0.2s;
+}
+
+.chevronOpen {
+    transform: rotate(180deg);
+}
+
+.list {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 8px);
+    min-width: 110px;
+    margin: 0;
+    padding: 6px;
+    list-style: none;
+    background: var(--cream);
+    border: 1px solid rgba(73, 51, 32, 0.15);
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(73, 51, 32, 0.15);
+}
+
+.option {
+    width: 100%;
+    padding: 9px 12px;
+    border-radius: 10px;
+}
+
+.option:hover {
+    background: rgba(73, 51, 32, 0.08);
+}
+
+.active {
+    color: var(--green);
+}

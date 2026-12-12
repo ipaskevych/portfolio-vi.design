@@ -1,0 +1,33 @@
+.hero {
+    width: 100%;
+    background: var(--cream);
+}
+
+.image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* невидимый, но читаемый заголовок для SEO */
+.srOnly {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* на телефоне широкий баннер становится крошечным,
+   поэтому обрезаем края и оставляем центр с портретом */
+@media (max-width: 768px) {
+    .image {
+        height: 320px;
+        object-fit: cover;
+        object-position: 50% center;
+    }
+}
